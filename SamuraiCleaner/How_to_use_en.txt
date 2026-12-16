@@ -1,0 +1,50 @@
+============================================================
+  SamuraiCleaner v1.0.0 — User Guide
+  Author: Samurai_PROGRAMER
+  GitHub: https://github.com/SamuraiWibePROGER
+============================================================
+
+1. LAUNCH
+   Run SamuraiCleaner.exe. When prompted by Windows UAC for
+   administrator rights, click "Yes" (this allows cleaning system
+   Temp, Windows Update cache, etc.).
+
+2. CLEANER
+   - Click "Scan" — the app will find junk by category.
+   - Uncheck anything you want to keep.
+   - Click "Clean selected".
+   - In Settings, you can enable "Preview mode (dry run)" —
+     the app will show what would be deleted without touching files.
+
+3. STARTUP
+   Tabs: Startup / Services / Tasks.
+   The "Toggle" button switches registry entries or startup shortcuts.
+   No antivirus checks — just a startup manager.
+
+4. DISK MAP
+   Shows which folders and files take the most space.
+   Click a slice to open a folder or file.
+
+5. TOOLS
+   Quick access to standard Windows utilities:
+   Task Manager, Disk Cleanup, Registry, Hosts, DNS flush, etc.
+
+6. STATISTICS
+   Cleanup history: how much space was freed and how many files deleted.
+
+7. SETTINGS
+   Language (RU/EN), thresholds, exclusions, use Recycle Bin instead
+   of permanent delete, update check.
+
+8. INFO
+   Quick guide and warning.
+
+------------------------------------------------------------
+IMPORTANT (WARNING):
+SamuraiCleaner is NOT an antivirus. It does not scan for viruses
+and does not remove programs. Deleting files is the user's
+responsibility. If you delete something important, it is your
+responsibility.
+
+Samurai_PROGRAMER // github.com/SamuraiWibePROGER
+============================================================
